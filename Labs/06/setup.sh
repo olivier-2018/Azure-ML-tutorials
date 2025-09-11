@@ -2,16 +2,16 @@
 
 # Create random string
 guid=$(cat /proc/sys/kernel/random/uuid)
-# suffix=${guid//[-]/}
-# suffix=${suffix:0:18}
-suffix=hsjb45892085hgjfdl
+suffix=${guid//[-]/}
+suffix=${suffix:0:18}
+echo "$suffix"
 
 # Set the necessary variables
 RESOURCE_GROUP="rg-dp100-l${suffix}"
 RESOURCE_PROVIDER="Microsoft.MachineLearningServices"
 # REGIONS=("eastus" "westus" "centralus" "northeurope" "westeurope")
-REGIONS=("switzerlandnorth")
 # RANDOM_REGION=${REGIONS[$RANDOM % ${#REGIONS[@]}]}
+RANDOM_REGION="switzerlandnorth"
 RANDOM_REGION=$REGIONS
 WORKSPACE_NAME="mlw-dp100-l${suffix}"
 COMPUTE_INSTANCE="ci${suffix}"
