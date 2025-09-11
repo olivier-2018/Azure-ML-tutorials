@@ -1,0 +1,6 @@
+artifact_location: file:///home/albator/TUTORIALS/Azure_ML/azure-ml-labs/Labs/07/mlruns/528983144128927759
+creation_time: 1756820923853
+experiment_id: '528983144128927759'
+last_update_time: 1756820923853
+lifecycle_stage: active
+name: mlflow-experiment-diabetes

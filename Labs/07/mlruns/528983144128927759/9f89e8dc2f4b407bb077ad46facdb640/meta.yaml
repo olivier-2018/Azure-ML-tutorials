@@ -1,0 +1,15 @@
+artifact_uri: file:///home/albator/TUTORIALS/Azure_ML/azure-ml-labs/Labs/07/mlruns/528983144128927759/9f89e8dc2f4b407bb077ad46facdb640/artifacts
+end_time: 1756821049600
+entry_point_name: ''
+experiment_id: '528983144128927759'
+lifecycle_stage: active
+run_id: 9f89e8dc2f4b407bb077ad46facdb640
+run_name: resilient-swan-650
+run_uuid: 9f89e8dc2f4b407bb077ad46facdb640
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756821049547
+status: 3
+tags: []
+user_id: albator

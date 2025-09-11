@@ -1,0 +1,7 @@
+.env
+.databricks.env
+.venv
+__pycache__/
+.mypy_cache/
+*.pyc
+uv.lock

@@ -1,0 +1,15 @@
+artifact_uri: file:///home/albator/TUTORIALS/Azure_ML/azure-ml-labs/Labs/07/mlruns/528983144128927759/0acf730b2c7543dbb74ca3e0987ff746/artifacts
+end_time: 1756821033807
+entry_point_name: ''
+experiment_id: '528983144128927759'
+lifecycle_stage: active
+run_id: 0acf730b2c7543dbb74ca3e0987ff746
+run_name: adventurous-seal-540
+run_uuid: 0acf730b2c7543dbb74ca3e0987ff746
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756821033742
+status: 3
+tags: []
+user_id: albator

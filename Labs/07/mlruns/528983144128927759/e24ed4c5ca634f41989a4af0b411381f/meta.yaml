@@ -1,0 +1,15 @@
+artifact_uri: file:///home/albator/TUTORIALS/Azure_ML/azure-ml-labs/Labs/07/mlruns/528983144128927759/e24ed4c5ca634f41989a4af0b411381f/artifacts
+end_time: 1756820945431
+entry_point_name: ''
+experiment_id: '528983144128927759'
+lifecycle_stage: active
+run_id: e24ed4c5ca634f41989a4af0b411381f
+run_name: mysterious-dog-662
+run_uuid: e24ed4c5ca634f41989a4af0b411381f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756820939848
+status: 3
+tags: []
+user_id: albator

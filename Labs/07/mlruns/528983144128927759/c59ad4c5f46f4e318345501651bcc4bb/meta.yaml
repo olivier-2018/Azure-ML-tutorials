@@ -1,0 +1,15 @@
+artifact_uri: file:///home/albator/TUTORIALS/Azure_ML/azure-ml-labs/Labs/07/mlruns/528983144128927759/c59ad4c5f46f4e318345501651bcc4bb/artifacts
+end_time: 1756821618633
+entry_point_name: ''
+experiment_id: '528983144128927759'
+lifecycle_stage: active
+run_id: c59ad4c5f46f4e318345501651bcc4bb
+run_name: amusing-stork-845
+run_uuid: c59ad4c5f46f4e318345501651bcc4bb
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756821618518
+status: 3
+tags: []
+user_id: albator

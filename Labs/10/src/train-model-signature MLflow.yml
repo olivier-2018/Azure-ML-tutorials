@@ -1,0 +1,27 @@
+#  MLflow.yml - train-model-defined/signature
+artifact_path: model
+flavors:
+  python_function:
+    env: conda.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.7.16
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 0.24.1
+mlflow_version: 1.30.1
+model_uuid: 960797c0661d43d5aba2c2598287bec5
+run_id: khaki_calypso_dgtvnzh4yl
+signature:
+  inputs:
+    '[{"name": "Pregnancies", "type": "integer"}, {"name": "PlasmaGlucose",
+    "type": "integer"}, {"name": "DiastolicBloodPressure", "type": "integer"}, {"name":
+    "TricepsThickness", "type": "integer"}, {"name": "DiastolicBloodPressure", "type":
+    "integer"}, {"name": "SerumInsulin", "type": "integer"}, {"name": "BMI", "type":
+    "double"}, {"name": "DiabetesPedigree", "type": "double"}, {"name": "Age", "type":
+    "integer"}]'
+  outputs: '[{"type": "boolean"}]'
+utc_time_created: "2025-09-10 15:25:10.754009"
